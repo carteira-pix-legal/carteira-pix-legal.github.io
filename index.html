@@ -1,30 +1,47 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Carteira PIX - Legal</title>
-    <style>
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-            max-width: 720px;
-            margin: 0 auto;
-            padding: 40px 20px;
-            line-height: 1.6;
-            color: #333;
-        }
-        h1 { font-size: 1.8rem; margin-bottom: 0.5em; }
-        ul { list-style: none; padding: 0; }
-        li { margin: 12px 0; }
-        a { color: #007AFF; text-decoration: none; font-size: 1.1rem; }
-        a:hover { text-decoration: underline; }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f6fa">
+  <meta name="description" content="Informações legais e políticas do app Carteira PIX.">
+  <title>PIX organizado, do seu jeito</title>
+  <link rel="icon" type="image/png" href="assets/appIcon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="theme.js" defer></script>
 </head>
 <body>
-    <h1>Carteira PIX</h1>
-    <ul>
-        <li><a href="politica-de-privacidade.html">Política de Privacidade</a></li>
-        <li><a href="termos-de-uso.html">Termos de Uso</a></li>
-    </ul>
+  <header class="topbar">
+    <nav class="nav" aria-label="Navegação principal">
+      <a class="brand" href="index.html"><img class="brand-icon" src="assets/appIcon.png" alt=""><span>Carteira PIX</span></a>
+      <div class="nav-right">
+        <div class="nav-links"><a href="politica-de-privacidade.html">Privacidade</a><a href="termos-de-uso.html">Termos</a></div>
+        <button class="theme-toggle" type="button" data-theme-toggle>🌙 Escuro</button>
+      </div>
+    </nav>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero-content">
+        <div>
+          <p class="eyebrow">Carteira PIX · iOS</p>
+          <h1>PIX organizado, do seu jeito.</h1>
+          <p class="hero-copy">Organize suas chaves Pix, gere cobranças e QR Codes e compartilhe pagamentos com rapidez. Tudo funciona offline, em um app simples e seguro no seu iPhone.</p>
+        </div>
+        <img class="hero-icon" src="assets/appIcon.png" alt="Ícone do app Carteira PIX">
+      </div>
+    </section>
+    <section class="link-grid" aria-label="Documentos legais">
+      <a class="link-card" href="politica-de-privacidade.html">
+        <span class="arrow" aria-hidden="true">↗</span><span class="card-icon" aria-hidden="true">◈</span>
+        <h2>Política de Privacidade</h2><p>Saiba como os dados e as informações de uso são tratados.</p>
+      </a>
+      <a class="link-card" href="termos-de-uso.html">
+        <span class="arrow" aria-hidden="true">↗</span><span class="card-icon" aria-hidden="true">✓</span>
+        <h2>Termos de Uso</h2><p>Conheça as condições e responsabilidades ao usar o app.</p>
+      </a>
+    </section>
+  </main>
+  <footer class="footer"><span>© 2026 Carteira PIX</span><div class="footer-links"><a href="politica-de-privacidade.html">Privacidade</a><a href="termos-de-uso.html">Termos de Uso</a></div></footer>
 </body>
 </html>

@@ -1,59 +1,47 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Política de Privacidade - Carteira PIX</title>
-    <style>
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-            max-width: 720px;
-            margin: 0 auto;
-            padding: 40px 20px;
-            line-height: 1.6;
-            color: #333;
-        }
-        h1 { font-size: 1.8rem; margin-bottom: 0.25em; }
-        h2 { font-size: 1.2rem; margin-top: 1.5em; }
-        p.updated { font-size: 0.9rem; color: #666; }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f6fa">
+  <meta name="description" content="Política de Privacidade do app Carteira PIX.">
+  <title>Política de Privacidade — Carteira PIX</title>
+  <link rel="icon" type="image/png" href="assets/appIcon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="theme.js" defer></script>
 </head>
 <body>
-    <h1>Política de Privacidade</h1>
-    <p class="updated">Última atualização: 30 de julho de 2026</p>
-
-    <h2>Visão Geral</h2>
-    <p>Carteira PIX ("o App") é um gerenciador pessoal de chaves PIX e gerador de cobranças. Sua privacidade é importante para nós. Esta política explica como tratamos seus dados.</p>
-
-    <h2>Coleta de Dados</h2>
-    <p>O App <strong>não</strong> coleta, transmite ou compartilha dados pessoais (como CPF, CNPJ, e-mail, telefone, valores de cobrança, chaves PIX ou payloads EMV) com terceiros. Todos os dados inseridos (chaves PIX, cobranças, configurações) são armazenados exclusivamente no seu dispositivo.</p>
-
-    <h2>Análises de Uso (Firebase Analytics)</h2>
-    <p>O App utiliza o <strong>Firebase Analytics (Google)</strong> para entender como os usuários interagem com o App e melhorar a experiência. Os dados coletados são:</p>
-    <ul>
-        <li><strong>Informações técnicas automáticas:</strong> modelo do dispositivo, versão do sistema operacional, versão do App, duração da sessão.</li>
-        <li><strong>Eventos de uso:</strong> tipo de chave PIX criada (categoria, não o valor), categoria de cobrança (ex: "Pessoal" ou "Trabalho"), tema escolhido, preferência de biometria — todos sem conteúdo sensível.</li>
-        <li><strong>Identificador do dispositivo:</strong> um identificador anônimo gerado pelo Firebase para distinguir usuários únicos.</li>
-    </ul>
-    <p><strong>O que NÃO é coletado:</strong> nenhum dado pessoal inserido no App (CPF, CNPJ, e-mail, telefone, nome do titular, valores de cobrança, chaves PIX, payloads EMV, nome do banco) é enviado ao Firebase ou a qualquer outro serviço.</p>
-    <p>Para mais informações, consulte a <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Política de Privacidade do Firebase</a> e a <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidade do Google</a>.</p>
-
-    <h2>Dados Biométricos</h2>
-    <p>Se você ativar a autenticação biométrica (Face ID / Touch ID), o App utiliza o framework LocalAuthentication da Apple. Os dados biométricos são tratados inteiramente pelo sistema operacional e nunca são acessados ou armazenados pelo App.</p>
-
-    <h2>Armazenamento de Dados</h2>
-    <p>Todos os dados são armazenados localmente no seu dispositivo usando o framework SwiftData da Apple. Você pode excluir seus dados a qualquer momento dentro do App ou nas Configurações do iOS.</p>
-
-    <h2>Serviços de Terceiros</h2>
-    <p>O App utiliza o <strong>Firebase Analytics</strong>, um serviço de análise fornecido pelo Google, para coletar dados anônimos de uso conforme descrito na seção "Análises de Uso". Nenhum outro serviço, API ou SDK de terceiros é utilizado. O App não utiliza frameworks de publicidade ou rastreamento.</p>
-
-    <h2>Privacidade de Crianças</h2>
-    <p>O App não coleta dados de crianças intencionalmente. Como nenhum dado pessoal é coletado de qualquer usuário, isso se aplica igualmente a todas as faixas etárias.</p>
-
-    <h2>Alterações nesta Política</h2>
-    <p>Podemos atualizar esta política periodicamente. As alterações serão refletidas nesta página com uma data atualizada.</p>
-
-    <h2>Contato</h2>
-    <p>Se você tiver dúvidas sobre esta política, entre em contato: <a href="mailto:felipew.dev@gmail.com">felipew.dev@gmail.com</a></p>
+  <header class="topbar"><nav class="nav" aria-label="Navegação principal">
+    <a class="brand" href="index.html"><img class="brand-icon" src="assets/appIcon.png" alt=""><span>Carteira PIX</span></a>
+    <div class="nav-right"><div class="nav-links"><a href="politica-de-privacidade.html" aria-current="page">Privacidade</a><a href="termos-de-uso.html">Termos</a></div><button class="theme-toggle" type="button" data-theme-toggle>🌙 Escuro</button></div>
+  </nav></header>
+  <main class="wrap">
+    <a class="back-link" href="index.html">← Voltar ao início</a>
+    <article class="doc">
+      <header class="doc-head"><p class="eyebrow">Informações legais</p><h1>Política de Privacidade</h1><p class="updated">Última atualização: 30 de julho de 2026</p></header>
+      <h2>Visão Geral</h2>
+      <p>Carteira PIX ("o App") é um gerenciador pessoal de chaves PIX e gerador de cobranças. Sua privacidade é importante para nós. Esta política explica como tratamos seus dados.</p>
+      <h2>Coleta de Dados</h2>
+      <p>O App <strong>não</strong> coleta, transmite ou compartilha dados pessoais (como CPF, CNPJ, e-mail, telefone, valores de cobrança, chaves PIX ou payloads EMV) com terceiros. Todos os dados inseridos (chaves PIX, cobranças, configurações) são armazenados exclusivamente no seu dispositivo.</p>
+      <h2>Análises de Uso (Firebase Analytics)</h2>
+      <p>O App utiliza o <strong>Firebase Analytics (Google)</strong> para entender como os usuários interagem com o App e melhorar a experiência. Os dados coletados são:</p>
+      <ul><li><strong>Informações técnicas automáticas:</strong> modelo do dispositivo, versão do sistema operacional, versão do App, duração da sessão.</li><li><strong>Eventos de uso:</strong> tipo de chave PIX criada (categoria, não o valor), categoria de cobrança (ex: "Pessoal" ou "Trabalho"), tema escolhido, preferência de biometria — todos sem conteúdo sensível.</li><li><strong>Identificador do dispositivo:</strong> um identificador anônimo gerado pelo Firebase para distinguir usuários únicos.</li></ul>
+      <p><strong>O que NÃO é coletado:</strong> nenhum dado pessoal inserido no App (CPF, CNPJ, e-mail, telefone, nome do titular, valores de cobrança, chaves PIX, payloads EMV, nome do banco) é enviado ao Firebase ou a qualquer outro serviço.</p>
+      <p>Para mais informações, consulte a <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Política de Privacidade do Firebase</a> e a <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidade do Google</a>.</p>
+      <h2>Dados Biométricos</h2>
+      <p>Se você ativar a autenticação biométrica (Face ID / Touch ID), o App utiliza o framework LocalAuthentication da Apple. Os dados biométricos são tratados inteiramente pelo sistema operacional e nunca são acessados ou armazenados pelo App.</p>
+      <h2>Armazenamento de Dados</h2>
+      <p>Todos os dados são armazenados localmente no seu dispositivo usando o framework SwiftData da Apple. Você pode excluir seus dados a qualquer momento dentro do App ou nas Configurações do iOS.</p>
+      <h2>Serviços de Terceiros</h2>
+      <p>O App utiliza o <strong>Firebase Analytics</strong>, um serviço de análise fornecido pelo Google, para coletar dados anônimos de uso conforme descrito na seção "Análises de Uso". Nenhum outro serviço, API ou SDK de terceiros é utilizado. O App não utiliza frameworks de publicidade ou rastreamento.</p>
+      <h2>Privacidade de Crianças</h2>
+      <p>O App não coleta dados de crianças intencionalmente. Como nenhum dado pessoal é coletado de qualquer usuário, isso se aplica igualmente a todas as faixas etárias.</p>
+      <h2>Alterações nesta Política</h2>
+      <p>Podemos atualizar esta política periodicamente. As alterações serão refletidas nesta página com uma data atualizada.</p>
+      <h2>Contato</h2>
+      <p>Se você tiver dúvidas sobre esta política, entre em contato: <a href="mailto:felipew.dev@gmail.com">felipew.dev@gmail.com</a></p>
+    </article>
+  </main>
+  <footer class="footer"><span>© 2026 Carteira PIX</span><div class="footer-links"><a href="politica-de-privacidade.html">Privacidade</a><a href="termos-de-uso.html">Termos de Uso</a></div></footer>
 </body>
 </html>
